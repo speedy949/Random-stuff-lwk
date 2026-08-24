@@ -1,0 +1,58 @@
+print("Hello, Welcome to Ty's Questionarie! Aboutttt Fast And Furious")
+
+print("Question 1: What type of car does Dom drive in the first movie?")
+print("A. 1969 Ford Mustang Boss 302")
+print("B. 1970 Dodge Charger R/T")
+print("C. 1995 Toyota Supra")
+print("D. 1967 Chevrolet Camaro SS")
+if input("Your answer: ") == "B":
+    print("Correct!")
+else:
+    print("Incorrect! The correct answer is 1970 Dodge Charger R/T.")
+
+
+print("Question 2: What model of car does Dom drive in the first movie?")
+print("A. 1995 Mitsubishi Eclipse")
+print("B. 1994 Toyota Supra")
+print("C. 1993 Mazda RX-7")
+print("D. Nissan Skyline GT-R")
+if input("Your answer: ") == "A":
+    print("Correct!")
+else:
+    print("Incorrect! The correct answer is 1995 Mitsubishi Eclipse.")
+
+
+print("Question 3: Which car is featured in Fast Five as Brian's Subaru?")
+print("A. 2008 Subaru Impreza WRX STI")
+print("B. 2009 Subaru Impreza WRX STI")
+print("C. 2010 Subaru Impreza WRX STI")
+print("D. 2011 Subaru Impreza WRX STI")
+
+if input("Your answer: ") == "D":
+    print("Correct!")
+else:
+    print("Incorrect! The correct answer is 2011 Subaru Impreza WRX STI.")
+
+
+print("Question 4: What is Brian's Supra known for?")
+print("A. Being the first car to Beat Dom in a race")
+print("B. Its powerful 2JZ engine and iconic orange design")
+print("C. Being a police interceptor")
+print("D. Having four nitrous tanks")
+
+if input("Your answer: ") == "B":
+    print("Correct!")
+else:
+    print("Incorrect! The correct answer is Its powerful 2JZ engine and iconic orange design")
+
+
+print("Question 5: How many cars were wrecked during the production of the original movie?")
+print("A. 52 Cars")
+print("B. 78 Cars")
+print("C. 130 Cars")
+print("D. 249 Cars")
+
+if input("Your answer: ") == "B":
+    print("Correct!")
+else:
+    print("Incorrect! The correct answer is 78 Cars")
