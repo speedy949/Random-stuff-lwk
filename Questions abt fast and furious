@@ -2,7 +2,7 @@
 list = []
 points=0
 
-print("Hello, Welcome to Ty's Questionarie! Aboutttt Fast And Furious")
+print("Hello, Welcome to Speedy's Questionarie! Aboutttt Fast And Furious")
 print("p.s your keyboard is case sensitive so please answer with the correct case")
 
 print("Question 1: What type of car does Dom drive in the first movie?")
