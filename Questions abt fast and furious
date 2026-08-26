@@ -1,3 +1,5 @@
+[]
+
 print("Hello, Welcome to Ty's Questionarie! Aboutttt Fast And Furious")
 
 print("Question 1: What type of car does Dom drive in the first movie?")
@@ -9,6 +11,7 @@ if input("Your answer: ") == "B":
     print("Correct!")
 else:
     print("Incorrect! The correct answer is 1970 Dodge Charger R/T.")
+
 
 
 print("Question 2: What model of car does Dom drive in the first movie?")
@@ -36,11 +39,11 @@ else:
 
 print("Question 4: What is Brian's Supra known for?")
 print("A. Being the first car to Beat Dom in a race")
-print("B. Its powerful 2JZ engine and iconic orange design")
+print("B. Having four nitrous tanks")
 print("C. Being a police interceptor")
-print("D. Having four nitrous tanks")
+print("D. Its powerful 2JZ engine and iconic orange design")
 
-if input("Your answer: ") == "B":
+if input("Your answer: ") == "D":
     print("Correct!")
 else:
     print("Incorrect! The correct answer is Its powerful 2JZ engine and iconic orange design")
@@ -56,3 +59,13 @@ if input("Your answer: ") == "B":
     print("Correct!")
 else:
     print("Incorrect! The correct answer is 78 Cars")
+
+
+print("Thank you for playing my questionaire")
+print("Play again? Y/N")
+
+if input("Your answer: ") == "Y":
+    print("Please restart the code again")
+    
+elif input("Your answer: ") == "N":
+    print("Thank you for playing my questionaire")
