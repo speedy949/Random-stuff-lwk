@@ -1,6 +1,9 @@
-[]
+
+list = []
+points=0
 
 print("Hello, Welcome to Ty's Questionarie! Aboutttt Fast And Furious")
+print("p.s your keyboard is case sensitive so please answer with the correct case")
 
 print("Question 1: What type of car does Dom drive in the first movie?")
 print("A. 1969 Ford Mustang Boss 302")
@@ -9,6 +12,8 @@ print("C. 1995 Toyota Supra")
 print("D. 1967 Chevrolet Camaro SS")
 if input("Your answer: ") == "B":
     print("Correct!")
+    points += 1
+    list.append("1970 Dodge Charger R/T")
 else:
     print("Incorrect! The correct answer is 1970 Dodge Charger R/T.")
 
@@ -21,6 +26,8 @@ print("C. 1993 Mazda RX-7")
 print("D. Nissan Skyline GT-R")
 if input("Your answer: ") == "A":
     print("Correct!")
+    points += 1
+    list.append("1995 Mitsubishi Eclipse")
 else:
     print("Incorrect! The correct answer is 1995 Mitsubishi Eclipse.")
 
@@ -33,6 +40,8 @@ print("D. 2011 Subaru Impreza WRX STI")
 
 if input("Your answer: ") == "D":
     print("Correct!")
+    points += 1
+    list.append("2011 Subaru Impreza WRX STI")
 else:
     print("Incorrect! The correct answer is 2011 Subaru Impreza WRX STI.")
 
@@ -45,6 +54,8 @@ print("D. Its powerful 2JZ engine and iconic orange design")
 
 if input("Your answer: ") == "D":
     print("Correct!")
+    points += 1
+    list.append("Its powerful 2JZ engine and iconic orange design")
 else:
     print("Incorrect! The correct answer is Its powerful 2JZ engine and iconic orange design")
 
@@ -57,8 +68,16 @@ print("D. 249 Cars")
 
 if input("Your answer: ") == "B":
     print("Correct!")
+    points += 1
+    list.append("78 Cars")
 else:
     print("Incorrect! The correct answer is 78 Cars")
+
+points = points * 20
+print("You got " + str(points) + "% on the quiz!")
+
+list = ', '.join(list)
+print("Your answers were: " + ' '.join(list))
 
 
 print("Thank you for playing my questionaire")
